@@ -1,0 +1,5 @@
+2025-04-18 14:11:44 | DEBUG    | trading_bot.client | Server time synced. Offset: -9 ms
+2025-04-18 14:11:44 | DEBUG    | trading_bot.client | → POST https://testnet.binancefuture.com/fapi/v1/order  params={'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.01', 'price': '3200', 'timeInForce': 'GTC', 'timestamp': 1744981904331, 'recvWindow': 5000}
+2025-04-18 14:11:44 | DEBUG    | trading_bot.client | ← HTTP 200  body={"orderId":4751901,"symbol":"ETHUSDT","status":"NEW","clientOrderId":"web_def456","price":"3200","avgPrice":"0.00000","origQty":"0.01","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","updateTime":1744981904571}
+2025-04-18 14:11:44 | INFO     | trading_bot.client | Order placed successfully. orderId=4751901 status=NEW
+2025-04-18 14:11:44 | INFO     | trading_bot      | Command completed successfully.
